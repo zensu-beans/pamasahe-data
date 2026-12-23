@@ -1,0 +1,49 @@
+[
+  {
+    "id": "placeholder-jeepney",
+    "mode": "jeepney",
+    "regulated": true,
+    "effective_date": "2026-01-01",
+    "base_meters": 4000,
+    "base_centavos": 1400,
+    "per_km_centavos": 175,
+    "source_url": null,
+    "verified_on": null,
+    "status": "placeholder"
+  },
+  {
+    "id": "placeholder-uv-express",
+    "mode": "uvExpress",
+    "regulated": true,
+    "effective_date": "2026-01-01",
+    "base_meters": 6000,
+    "base_centavos": 3000,
+    "per_km_centavos": 250,
+    "source_url": null,
+    "verified_on": null,
+    "status": "placeholder"
+  },
+  {
+    "id": "placeholder-bus",
+    "mode": "bus",
+    "regulated": true,
+    "effective_date": "2026-01-01",
+    "base_meters": 5000,
+    "base_centavos": 1500,
+    "per_km_centavos": 200,
+    "source_url": null,
+    "verified_on": null,
+    "status": "placeholder"
+  },
+  {
+    "id": "placeholder-tricycle",
+    "mode": "tricycle",
+    "regulated": false,
+    "effective_date": "2026-01-01",
+    "typical_low_centavos": 2000,
+    "typical_high_centavos": 4000,
+    "source_url": null,
+    "verified_on": null,
+    "status": "placeholder"
+  }
+]
